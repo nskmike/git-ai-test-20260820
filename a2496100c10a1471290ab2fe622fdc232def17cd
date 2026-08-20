@@ -1,0 +1,5 @@
+interleave.py
+  s_66acfe683f687b::t_65a42b2c17b9ca 1-5
+  s_71516ea4bda161::t_d503f6325596d3 6-9
+---
+{"artifacts": {"s_66acfe683f687b": {"path": "sessions/s_66acfe683f687b.json"}}, "base_commit_sha": "a2496100c10a1471290ab2fe622fdc232def17cd", "branch": "master", "git_ai_version": "0.6.19", "prompts": {}, "schema_version": "authorship/3.0.0", "sessions": {"s_66acfe683f687b": {"agent_id": {"id": "opencode:70187", "model": "big-pickle", "tool": "opencode"}, "human_author": "Mike S <nskmike@gmail.com>"}, "s_71516ea4bda161": {"agent_id": {"id": "claude:agent-af4c972952d556d85.jsonl", "model": "claude-sonnet-5", "tool": "claude"}, "custom_attributes": {"confidence": "0.10", "source": "watcher"}, "human_author": "Mike S <nskmike@gmail.com>"}}, "tokens": {"by_model": {"big-pickle": {"cached": 17408, "completion": 234, "prompt": 18717, "requests": 2, "thoughts": 0, "total": 18951}}, "cached": 17408, "completion": 234, "prompt": 18717, "requests": 2, "source": "opencode", "thoughts": 0, "total": 18951}}
