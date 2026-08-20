@@ -1,0 +1,4 @@
+crashed.py
+  s_dfde75a0c4e14c::t_c46cb13ecf4442 1-3
+---
+{"artifacts": {"s_dfde75a0c4e14c": {"path": "sessions/s_dfde75a0c4e14c.json"}}, "base_commit_sha": "6344712bf37c9d7c559eec41ed05e965c2a320b1", "branch": "master", "git_ai_version": "0.6.19", "prompts": {}, "schema_version": "authorship/3.0.0", "sessions": {"s_dfde75a0c4e14c": {"agent_id": {"id": "opencode:74440", "model": "big-pickle", "tool": "opencode"}, "human_author": "Mike S <nskmike@gmail.com>"}}}
