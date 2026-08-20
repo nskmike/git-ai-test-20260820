@@ -1,0 +1,4 @@
+tests/test_shapes.py
+  h_77d4b2f0d05ef8 3
+---
+{"base_commit_sha": "dc2f9d376607d7f80db556c1e8af1162f7406f4c", "branch": "master", "git_ai_version": "0.6.19", "humans": {"h_77d4b2f0d05ef8": {"author": "Mike S <nskmike@gmail.com>"}}, "prompts": {}, "schema_version": "authorship/3.0.0", "tokens": {"by_model": {"big-pickle": {"cached": 39040, "completion": 559, "prompt": 49886, "requests": 5, "thoughts": 0, "total": 50445}}, "cached": 39040, "completion": 559, "prompt": 49886, "requests": 5, "source": "opencode", "thoughts": 0, "total": 50445}}
