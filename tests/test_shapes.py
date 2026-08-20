@@ -1,6 +1,6 @@
 import math
 
-from shapes.circle import Circle
+from shapes.disc import Circle
 from shapes.square import Square
 from shapes.triangle import Triangle
 
