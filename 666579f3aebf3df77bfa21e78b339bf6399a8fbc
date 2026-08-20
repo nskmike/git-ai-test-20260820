@@ -1,0 +1,4 @@
+calc.py
+  s_df1a280add54bd::t_b52ca0edeca5c0 16-18,26
+---
+{"artifacts": {"s_df1a280add54bd": {"path": "sessions/s_df1a280add54bd.json"}}, "base_commit_sha": "666579f3aebf3df77bfa21e78b339bf6399a8fbc", "branch": "master", "git_ai_version": "0.6.19", "prompts": {}, "schema_version": "authorship/3.0.0", "sessions": {"s_df1a280add54bd": {"agent_id": {"id": "opencode:67936", "model": "big-pickle", "tool": "opencode"}, "human_author": "Mike S <nskmike@gmail.com>"}}, "tokens": {"by_model": {"big-pickle": {"cached": 46720, "completion": 642, "prompt": 49273, "requests": 5, "thoughts": 0, "total": 49915}}, "cached": 46720, "completion": 642, "prompt": 49273, "requests": 5, "source": "opencode", "thoughts": 0, "total": 49915}}
