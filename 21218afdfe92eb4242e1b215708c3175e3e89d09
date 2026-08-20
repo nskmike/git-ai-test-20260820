@@ -1,0 +1,10 @@
+shapes/circle.py
+  s_fc7500593a22ac::t_2d00e0885abbef 1-12
+shapes/square.py
+  s_fc7500593a22ac::t_5d739721d0f6df 1-9
+shapes/triangle.py
+  s_fc7500593a22ac::t_3d98b97fc311f5 1-7
+tests/test_shapes.py
+  s_fc7500593a22ac::t_ca3ae8a12d5bf0 1-24
+---
+{"artifacts": {"s_fc7500593a22ac": {"path": "sessions/s_fc7500593a22ac.json"}}, "base_commit_sha": "21218afdfe92eb4242e1b215708c3175e3e89d09", "branch": "master", "git_ai_version": "0.6.19", "lost": {"discard_ai": 5, "rework_ai": 0}, "prompts": {}, "schema_version": "authorship/3.0.0", "sessions": {"s_fc7500593a22ac": {"agent_id": {"id": "opencode:72437", "model": "big-pickle", "tool": "opencode"}, "human_author": "Mike S <nskmike@gmail.com>"}}, "tokens": {"by_model": {"big-pickle": {"cached": 67264, "completion": 1487, "prompt": 78594, "requests": 8, "thoughts": 0, "total": 80081}}, "cached": 67264, "completion": 1487, "prompt": 78594, "requests": 8, "source": "opencode", "thoughts": 0, "total": 80081}}
