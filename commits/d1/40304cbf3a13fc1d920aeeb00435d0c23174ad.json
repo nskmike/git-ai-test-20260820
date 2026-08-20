@@ -1,0 +1,13 @@
+{
+ "ai": 2,
+ "branch": "master",
+ "discard": 0,
+ "docs": {
+  "ai": 2,
+  "human": 0
+ },
+ "human": 0,
+ "model": "claude-sonnet-5",
+ "rework": 0,
+ "tokens": 0
+}
