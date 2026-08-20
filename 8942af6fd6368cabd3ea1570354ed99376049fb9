@@ -1,0 +1,4 @@
+.opencode/plugins/git-ai.js
+  s_c85af1bf0a7234::t_a92a4a590df7ea 1-15
+---
+{"base_commit_sha": "8942af6fd6368cabd3ea1570354ed99376049fb9", "branch": "master", "git_ai_version": "0.6.19", "prompts": {}, "schema_version": "authorship/3.0.0", "sessions": {"s_c85af1bf0a7234": {"agent_id": {"id": "claude:pid61876", "model": "", "tool": "claude"}, "custom_attributes": {"confidence": "0.89", "source": "watcher"}, "human_author": "Mike S <nskmike@gmail.com>"}}}
