@@ -1,0 +1,4 @@
+README.md
+  s_9b855d26404383::t_46ba12d3ffef01 1-2
+---
+{"base_commit_sha": "d140304cbf3a13fc1d920aeeb00435d0c23174ad", "branch": "master", "git_ai_version": "0.6.19", "prompts": {}, "schema_version": "authorship/3.0.0", "sessions": {"s_9b855d26404383": {"agent_id": {"id": "claude:7b159295-19ee-4d34-a02e-6796352efe47.jsonl", "model": "claude-sonnet-5", "tool": "claude"}, "custom_attributes": {"confidence": "0.15", "source": "watcher"}, "human_author": "Mike S <nskmike@gmail.com>"}}}
