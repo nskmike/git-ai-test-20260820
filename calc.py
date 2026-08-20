@@ -13,6 +13,9 @@ class Calculator:
             raise ValueError("Cannot divide by zero")
         return a / b
 
+    def power(self, a, b):
+        return a ** b
+
 
 if __name__ == "__main__":
     calc = Calculator()
@@ -20,3 +23,4 @@ if __name__ == "__main__":
     print(calc.subtract(10, 4))
     print(calc.multiply(6, 7))
     print(calc.divide(20, 4))
+    print(calc.power(2, 10))
